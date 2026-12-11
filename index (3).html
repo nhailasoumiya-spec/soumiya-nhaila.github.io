@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilyass EL GHZAOUI — Maintenance, Fiabilité, Qualité | Stage PFE février 2027</title>
+<meta name="description" content="Élève ingénieur en génie industriel. 6 projets chiffrés en maintenance, fiabilité et qualité (OCP, LEONI, FICOSA). Stage PFE de 4 à 6 mois dès février 2027.">
+<meta name="theme-color" content="#1f4e79">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12263a;--steel:#1f4e79;--amber:#f0a500;--paper:#f3f6f9;--line:#d5dde5;--mute:#52667a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;color:var(--ink)}
+h1,h2,h3,h4{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
+a{color:var(--steel)}.wrap{max-width:1080px;margin:0 auto;padding:0 22px}[hidden]{display:none!important}
+header{position:sticky;top:0;z-index:5;background:var(--ink)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;flex-wrap:wrap}
+header a{color:#cfdbe7;text-decoration:none;margin-left:16px;font-size:15px}header a.b{font:700 20px "Barlow Condensed";color:#fff;margin:0}header a:hover{color:var(--amber)}
+.hero{background:var(--ink);color:#fff;padding:60px 0 0}
+.hero h1{font-size:clamp(44px,8vw,84px)}.hero .lead{max-width:640px;color:#cfdbe7;font-size:19px;margin:16px 0 24px}
+.btn{display:inline-block;padding:11px 20px;border-radius:3px;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
+.p{background:var(--amber);color:var(--ink)}.s{border:1px solid #5d7a96;color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;border-top:1px solid #2d4a66}
+.kpis div{padding:20px 16px 24px 0}.kpis div+div{padding-left:18px;border-left:1px solid #2d4a66}
+.kpis b,.big b{display:block;font:700 clamp(34px,5vw,54px)/1 "Barlow Condensed"}.kpis b{color:var(--amber)}.kpis span{font-size:14px;color:#b6c6d6}
+section{padding:68px 0}.alt{background:var(--paper)}h2{font-size:clamp(32px,5vw,46px);margin-bottom:6px}.sub{color:var(--mute);margin:0 0 32px;max-width:640px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{display:block;background:#fff;border:1px solid var(--line);border-top:5px solid var(--steel);text-decoration:none;color:inherit}
+.card:hover,.card:focus-visible{border-top-color:var(--amber);box-shadow:0 6px 20px rgba(18,38,58,.12)}
+.card img{width:100%;height:170px;object-fit:cover;display:block;background:var(--paper)}
+.cb{padding:18px 20px 20px}.pm{font-size:14px;color:var(--mute);margin:0 0 4px}.card h3{font-size:27px;margin-bottom:8px}
+.kv{display:flex;gap:12px;align-items:baseline;margin:10px 0;padding:10px 12px;background:var(--ink);color:#fff}
+.kv b{font:700 34px/1 "Barlow Condensed";color:var(--amber);white-space:nowrap}.kv span{font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}.tags li{background:var(--paper);border:1px solid var(--line);padding:1px 9px;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s;padding:0;list-style:none}
+.steps li{border-top:3px solid var(--amber);padding-top:10px}.steps h3{font-size:24px}.steps p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}.two h3{font-size:26px;margin:0 0 10px}.two ul{padding-left:18px;margin:0}.two li{margin-bottom:6px}
+.sk{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.sk h3{font-size:23px;border-bottom:3px solid var(--amber);display:inline-block}.sk p{margin:6px 0 0;color:var(--mute)}
+footer{background:var(--ink);color:#cfdbe7;padding:54px 0 32px}footer h2{color:#fff}footer a:not(.btn){color:var(--amber)}
+/* project page */
+.back{display:inline-block;margin:26px 0 0;font-weight:600}
+.ph{padding:20px 0 34px}.ph h1{font-size:clamp(38px,6vw,64px);margin:6px 0 10px}
+.big{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.big div{background:var(--ink);color:#fff;padding:16px 18px;border-left:6px solid var(--amber)}.big b{color:var(--amber)}.big span{font-size:14px;color:#cfdbe7}
+.pg{padding:34px 0;border-top:1px solid var(--line)}.pg h2{font-size:34px;margin-bottom:14px}.pg ol,.pg ul.r{margin:0;padding-left:20px;max-width:760px}.pg li{margin-bottom:8px}
+ul.r b{background:rgba(240,165,0,.28);padding:0 3px}ul.r{font-size:18px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.gal figure{margin:0;border:1px solid var(--line);background:#fff}.gal img{width:100%;display:block;max-height:340px;object-fit:contain;background:var(--paper)}
+.gal figcaption{font-size:13px;color:var(--mute);padding:6px 10px}
+table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "IBM Plex Sans";color:var(--mute);background:var(--paper)}td:first-child{font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto}.note{font-size:13px;color:var(--mute)}
+.bar{height:26px;color:#fff;font-weight:600;padding:2px 8px;font-size:13px;margin-bottom:4px}
+.nav2{display:flex;justify-content:space-between;gap:12px;padding:26px 0 60px;border-top:1px solid var(--line);flex-wrap:wrap}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media(max-width:820px){.kpis{grid-template-columns:1fr 1fr}.kpis div:nth-child(3){border-left:0;padding-left:0}.cards,.steps,.two,.sk,.big{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="b" href="#haut">Ilyass EL GHZAOUI</a><nav><a href="#projets">Projets</a><a href="#methode">Méthode</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></nav></div></header>
+
+<main id="home">
+<div class="hero" id="haut"><div class="wrap">
+<p style="color:var(--amber);font-weight:600;margin:0 0 8px">Recherche un stage PFE de 4 à 6 mois · dès février 2027</p>
+<h1>Ilyass EL GHZAOUI</h1>
+<p style="font:600 26px 'Barlow Condensed';margin:6px 0 0">Élève ingénieur · Génie industriel · Maintenance et risques industriels</p>
+<p class="lead">Maintenance, fiabilité, qualité : j'exploite les données de pannes, je trouve les causes racines, puis je chiffre l'effet des actions.</p>
+<a class="btn p" href="#projets">Voir les 6 projets</a><a class="btn s" href="assets/CV_Ilyass_Elghzaoui.pdf">Voir le CV</a>
+<div class="kpis"><div><b>23 %</b><span>du temps d'arrêt du parc dû à un seul système (OCP)</span></div><div><b>−80 %</b><span>d'arrêts visés après plan d'amélioration (estimé)</span></div><div><b>4</b><span>stages : OCP, LEONI, FICOSA, ISMA TOUR</span></div><div><b>40 → 0</b><span>story points du backlog Scrum en 3 sprints</span></div></div>
+</div></div>
+
+<section id="projets"><div class="wrap"><h2>Projets</h2><p class="sub">6 projets, une page chacun : contexte, démarche, photos, résultats et outils utilisés.</p><div class="cards" id="cards"></div></div></section>
+
+<section id="methode" class="alt"><div class="wrap"><h2>Ma méthode</h2><p class="sub">De la donnée à la décision.</p>
+<ol class="steps"><li><h3>Collecter</h3><p>Historiques GMAO, relevés, flux de production : je pars de données réelles.</p></li><li><h3>Diagnostiquer</h3><p>Pareto/ABC, AMDEC, Ishikawa, MTBF/MTTR : j'isole les causes qui pèsent le plus.</p></li><li><h3>Agir</h3><p>8D, PDCA, dimensionnement, simulation MATLAB avant de toucher à l'équipement.</p></li><li><h3>Vérifier</h3><p>Mesure avant/après, limites annoncées, estimations signalées comme telles.</p></li></ol></div></section>
+
+<section id="parcours"><div class="wrap"><div class="two">
+<div><h3>Expériences</h3><ul><li><b>OCP, Khouribga</b> · juil.–août 2026 · Maintenance & Fiabilité</li><li><b>LEONI, Bouznika</b> · juil. 2025 · Qualité</li><li><b>FICOSA, Salé</b> · avr.–mai 2024 · Maintenance</li><li><b>ISMA TOUR, Salé</b> · juil. 2023 · Fabrication mécanique : usinage, métrologie, lecture de plans</li></ul></div>
+<div><h3>Formation</h3><ul><li><b>2024–2027</b> · Cycle ingénieur d'État, option Maintenance et risques industriels, EMG Rabat</li><li><b>2022–2024</b> · DUT génie mécanique et productique, EST Casablanca</li><li>Certifications 2026 : Lean Six Sigma Green Belt, Machine Learning Python, Power BI</li><li>Arabe (maternelle) · Français et anglais (intermédiaire)</li></ul></div></div></div></section>
+
+<section id="competences" class="alt"><div class="wrap"><h2>Compétences</h2><p class="sub">&nbsp;</p><div class="sk">
+<div><h3>Maintenance et fiabilité</h3><p>Préventive, corrective, conditionnelle · AMDEC · Pareto/ABC · MTBF/MTTR · Weibull · GMAO · ISO 10816-3</p></div>
+<div><h3>Qualité et amélioration continue</h3><p>8D · QQOQCP · 5 Pourquoi · QRQC · PDCA · Lean · 5S · TRS/OEE · Scrum</p></div>
+<div><h3>Conception</h3><p>Conception et dimensionnement mécanique · analyse fonctionnelle · RDM · gammes d'usinage · étude de coût</p></div>
+<div><h3>Outils</h3><p>CATIA V5 · SolidWorks · MATLAB · Python · Power BI · OptiMaint · Excel avancé · MySQL</p></div></div></div></section>
+</main>
+
+<main id="proj" hidden><div class="wrap" id="pc"></div></main>
+
+<footer id="contact"><div class="wrap"><h2>Un sujet de PFE en maintenance, fiabilité ou qualité ?</h2>
+<p>Stage de 4 à 6 mois dès février 2027. Écrivez-moi avec le sujet, la durée et le lieu.</p>
+<a class="btn p" href="mailto:ilyasselghzaoui10@gmail.com">Écrire un e-mail</a><a class="btn s" href="assets/CV_Ilyass_Elghzaoui.pdf">Voir le CV (PDF)</a>
+<p>ilyasselghzaoui10@gmail.com · Salé, Maroc · <a href="https://linkedin.com/in/ilyass-el-ghzaoui">LinkedIn</a> · <a href="https://github.com/ilyasselghzaoui10-stack">GitHub</a></p>
+<small>© 2026 Ilyass EL GHZAOUI</small></div></footer>
+
+<script>
+var A="images/app/",S="images/station-graissage/",P="images/presse/";
+var D=[
+{id:"ocp",tag:"Stage OCP · Khouribga · juil.–août 2026",t:"Fiabilité de la roue-pelle TAIM WESER",
+ sum:"Étude critique de la roue-pelle et amélioration du système d'orientation.",
+ kpi:["23 %","du temps d'arrêt du parc"],
+ big:[["23 %","du temps d'arrêt du parc dû au système d'orientation"],["×1,9","MTTR : 11,25 h contre 5,85 h de moyenne"],["−39,7 %","torsion sur le groupe maître (simulation MATLAB)"]],
+ ctx:"La roue-pelle TAIM WESER (reprise du phosphate sur parc de stockage, parc El Wafi, secteur Daoui) subissait des arrêts longs. Il fallait identifier le sous-système le plus pénalisant et traiter ses causes racines.",
+ steps:["<b>Analyse quantitative</b> : historique GMAO sur 200 jours, indicateurs EN 13306, classement Pareto/ABC par organe.","<b>Analyse qualitative</b> : AMDEC et diagramme d'Ishikawa (5M) du système d'orientation.","<b>Vérification du dimensionnement</b> : couronne, 3 motoréducteurs de 7,5 kW, pignons, arbre.","<b>Plan d'amélioration</b> : commande Maître-Esclave validée par simulation, maintenance conditionnelle."],
+ res:["Système d'orientation : <b>~23 % du temps d'arrêt</b>, MTTR <b>11,25 h</b> contre 5,85 h.","<b>2 modes de défaillance critiques</b> : déséquilibre de charge (C = 48) et déboîtement des billes (C = 40).","Cause racine : <b>29,1 kW nécessaires pour 22,5 kW installés</b>, un groupe montait à ~194 % de sa puissance. Couronne, pignons, arbre : marges confortables.","Simulation : torsion du groupe maître <b>réduite de 39,7 %</b>.","Gains estimés : <b>MTBF +233 %</b>, <b>MTTR −40 %</b>, <b>arrêts d'orientation −80 %</b>."],
+ note:"Observation sur 200 jours, extrapolations indicatives. Seuils de maintenance conditionnelle à calibrer sur le terrain. Données brutes OCP non publiées.",
+ chart:[["Orientation : 11,25 h",100,"#b3402a"],["Moyenne du parc : 5,85 h",52,"#1f4e79"],["Après −40 % (estimé) : 6,75 h",60,"#2f8a5b"]],
+ tools:[["GMAO","Extraction de 200 jours d'historique de pannes : base de tous les indicateurs."],["Excel","Calcul MTBF, MTTR, disponibilité (EN 13306) et classement Pareto/ABC."],["AMDEC","Cotation de la criticité des modes de défaillance (48 et 40 pour les deux critiques)."],["Ishikawa (5M)","Recherche des causes du déséquilibre de charge."],["Dimensionnement mécanique","Vérification couronne, motorisation, pignons, arbre (torsion + flexion)."],["MATLAB","Simulation de la commande Maître-Esclave (Torque Follower)."],["ISO 10816-3, Pt100, codeurs","Base de l'architecture de maintenance conditionnelle proposée (vibrations, température)."]],
+ imgs:[["images/ocp/roue-pelle.jpg","Roue-pelle TAIM WESER"],["images/ocp/pareto.jpg","Pareto du temps d'arrêt"],["images/ocp/simulation-matlab.jpg","Simulation MATLAB"]]},
+{id:"leoni",tag:"Stage LEONI · Bouznika · juillet 2025",t:"Insertion des fusibles, ligne EGR ICE",
+ sum:"Démarche 8D sur un défaut d'assemblage de faisceaux automobiles.",kpi:["8D","cause racine + cahier des charges"],
+ big:[["100 %","des produits douteux contrôlés (test électrique + visuel)"],["< 30 N","effort opérateur exigé pour le futur gabarit"],["> 1 000","cycles de durée de vie exigés"]],
+ ctx:"Après le transfert d'une partie de la production à Bouznika, les fusibles verts 30 A s'inséraient mal et étaient forcés au tournevis : bus bar déformé, contacts intermittents, réclamations client. Le poste Caméra ne détectait pas ces défauts.",
+ steps:["Cadrage du problème et de l'équipe avec le <b>QQOQCP</b>.","Recherche des causes : <b>Ishikawa (5M)</b>.","<b>Confinement</b> : QRQC, quarantaine, test électrique et contrôle visuel à 100 %.","Cause racine par les <b>5 Pourquoi</b>, solution choisie par matrice impact/faisabilité, plan <b>PDCA</b>.","Analyse fonctionnelle et cahier des charges d'un gabarit d'insertion et d'un outil d'extraction.","Pérennisation : instructions de travail, standards visuels, suppression des tournevis, formation."],
+ res:["<b>Cause racine identifiée</b> : aucun outil de guidage prévu lors du transfert de production.","Flux <b>sécurisé à 100 %</b> par les actions de confinement.","<b>Cahier des charges complet</b> du guide-fusible : insertion droite, effort &lt; 30 N, &gt; 1 000 cycles, sans modifier boîtier ni poste.","Prototype prévu en impression 3D (conception CATIA V5)."],
+ tools:[["8D, QQOQCP","Structure de la résolution : cadrage, équipe, actions, pérennisation."],["Ishikawa, 5 Pourquoi","Passage des causes possibles à la cause racine."],["QRQC","Réunion de confinement avec qualité, retouche, chef de ligne."],["Matrice impact/faisabilité","Choix de la solution à retenir."],["PDCA","Prototype sur poste pilote puis généralisation."],["Bête à cornes, pieuvre, SADT","Analyse fonctionnelle du gabarit."],["CATIA V5","Conception du guide-fusible, base du prototype 3D."],["Multimètre, testeur de continuité","Test électrique des faisceaux retouchés."]],
+ imgs:[["images/leoni/fusible.jpg","Fusible 30 A"],["images/leoni/ishikawa.jpg","Diagramme d'Ishikawa"],["images/leoni/gabarit.jpg","Gabarit d'insertion"]]},
+{id:"fiabilite",tag:"Projet personnel · Python",t:"Calculateur de fiabilité industrielle",
+ sum:"Application web FMD alimentée directement par un export GMAO.",kpi:["3","onglets : équipement, système, parc GMAO"],
+ big:[["3","analyses : équipement, système, parc complet"],["pytest","calculs validés par tests automatisés"],["Excel","export avec formules et graphiques"]],
+ ctx:"Les calculs de fiabilité, maintenabilité et disponibilité se font souvent à la main dans Excel : long, peu fiable et difficile à refaire pour tout un parc. J'ai construit un outil qui automatise cette démarche.",
+ steps:["<b>Équipement</b> : MTBF, MTTR, λ, μ, disponibilité, R(t), F(t), estimation du β de Weibull et politique de maintenance adaptée.","<b>Système</b> : série, parallèle actif, k parmi n, secours passif, groupes imbriqués, schéma de fiabilité.","<b>Import GMAO</b> : lecture d'un export OptiMaint, détection automatique des colonnes, synthèse par équipement.","<b>Architecture</b> : moteur de calcul séparé de l'interface, hypothèses documentées."],
+ res:["Remplace des calculs manuels par <b>un outil réutilisable sur tout un parc</b>.","<b>Calculs vérifiés par une suite de tests pytest</b>.","Export Excel avec formules et graphiques, historique des analyses, mode sombre.","Même démarche que l'OCP (GMAO → EN 13306 → décision), désormais <b>outillée</b>."],
+ tools:[["Python","Langage de l'application et du moteur de calcul."],["Streamlit","Interface web : onglets, formulaires, graphiques."],["pandas, NumPy","Lecture des exports GMAO, calculs d'indicateurs."],["SciPy","Estimation de Weibull (régression sur rangs médians)."],["Matplotlib","Courbes R(t), λ(t), schémas de fiabilité."],["openpyxl, xlsxwriter","Export Excel avec formules."],["pytest","Tests automatisés des formules."],["OptiMaint, GitHub","Source des données de pannes ; code versionné."]],
+ imgs:[[A+"app-equipement.jpg","Onglet Équipement : MTBF, MTTR, Weibull"],[A+"app-systeme.jpg","Onglet Système : schéma série/parallèle"],[A+"app-import-gmao.jpg","Onglet Import GMAO"]],link:["https://github.com/ilyasselghzaoui10-stack/app-fiabilite","Code sur GitHub"]},
+{id:"ficosa",tag:"Stage FICOSA · Salé · avril–mai 2024 · PFE DUT",t:"Station de graissage, poste 20",
+ sum:"Conception d'une station pour une machine d'assemblage de rétroviseurs.",kpi:["≈ 10 600 DH","coût total estimé"],
+ big:[["≈ 10 600 DH","coût total estimé de la station"],["3D","conception complète sous CATIA V5"],["1","dossier fournisseur : dessins + ensemble"]],
+ ctx:"Au poste 20 (tourillon, ressort, platine), la lubrification manuelle ou semi-automatique donnait une application variable, un risque de contamination, du gaspillage de graisse et des problèmes d'ergonomie.",
+ steps:["Observation de la ligne, analyse des défaillances, choix du sujet.","Cahier des charges et analyse fonctionnelle.","Conception 3D : cadre et porte, plateau presseur, tiges de guidage, supports, capot.","Dessins de définition et dessin d'ensemble pour le fournisseur.","Étude économique : matière, composants, main-d'œuvre, usinage."],
+ res:["<b>Station entièrement conçue et documentée</b> pour le fournisseur, coût <b>≈ 10 600 DH</b>.","Objectifs : <b>moins de contamination</b>, <b>réservoir de graisse entièrement consommé</b>, moins de manipulations, meilleure ergonomie et sécurité.","En parallèle : <b>maintenance préventive et corrective</b> sur la ligne d'assemblage."],
+ tools:[["CATIA V5","Modélisation 3D et dessins de définition."],["Analyse fonctionnelle","Traduction du besoin en cahier des charges."],["Vérins pneumatiques, pompe","Actionnement du plateau presseur."],["Lecture de plans","Dessins pour le fournisseur."],["Chiffrage","Matière, composants, main-d'œuvre, usinage."]],
+ imgs:[[S+"station-assemblage-3d.jpg","Vue 3D d'ensemble"],[S+"plateau-3d.jpg","Plateau presseur"],[S+"dessin-ensemble.jpg","Dessin d'ensemble"]]},
+{id:"presse",tag:"PFE DUT · EST Casablanca · 2024 · équipe de 3",t:"Carter de sécurité, presse hydraulique 50 t",
+ sum:"Protection de l'opérateur, du cahier des charges à la pièce usinée.",kpi:["≈ 12 000 DH","coût total maîtrisé"],
+ big:[["50 t","presse hydraulique sécurisée"],["≈ 12 000 DH","étude, matière, réalisation"],["3","personnes dans l'équipe projet"]],
+ ctx:"Concevoir et réaliser un carter de protection pour une presse hydraulique de 50 t, afin de protéger l'opérateur.",
+ steps:["<b>Analyse fonctionnelle</b> : bête à cornes, pieuvre, SADT, FAST.","<b>Dimensionnement</b> : vis de pression, vis de serrage des paumelles, fixation (cisaillement), axe de paumelle.","<b>Conception 3D</b> sous CATIA et SolidWorks, dessins de définition.","<b>Fabrication</b> : gammes d'usinage, temps de coupe, réalisation à l'atelier de l'école."],
+ res:["<b>Système réalisé à l'atelier</b> de l'école.","Coût total <b>≈ 12 000 DH</b>.","<b>Chaîne complète</b> : cahier des charges, calcul, CAO, usinage, chiffrage."],
+ tools:[["CATIA, SolidWorks","Modélisation 3D du carter et de ses pièces."],["RDM","Dimensionnement des vis et de l'axe."],["Analyse fonctionnelle","Bête à cornes, pieuvre, SADT, FAST."],["Tournage, fraisage, perçage, taraudage","Fabrication à l'atelier selon les gammes."],["Étude de coût","Chiffrage étude, matière, réalisation."]],
+ imgs:[[P+"presse-3d.jpg","Presse hydraulique 50 t"],[P+"systeme-securite-3d.jpg","Carter de protection"],[P+"tige-filetee-3d.jpg","Tige filetée"],[P+"dessin-definition.jpg","Dessin de définition"]]},
+{id:"fontaine",tag:"Projet Agile (Scrum)",t:"Fontaine lumineuse avec jumeau numérique",
+ sum:"Fontaine miniature pilotée par ESP32 et surveillée par un jumeau numérique.",kpi:["40 → 0","story points en 3 sprints"],
+ big:[["40 SP","livrés en 3 sprints (16, 13, 11)"],["8","user stories avec critères d'acceptation"],["ESP32","LED RGB + capteur à ultrasons"]],
+ ctx:"Projet de conception en méthode Scrum : une fontaine lumineuse instrumentée, associée à un jumeau numérique pour le suivi et la maintenance.",
+ steps:["Modélisation 3D sous <b>CATIA V5</b>.","Dimensionnement hydraulique : pompe 3–5 W, débit 150–300 L/h.","Synchronisation LED RGB et capteur à ultrasons (hauteur du jet) sur <b>ESP32</b>.","Tableau de bord temps réel : débit, hauteur, température, alerte de maintenance."],
+ res:["Backlog de <b>40 SP ramené à 0 en 3 sprints</b>.","<b>Alerte de maintenance</b> sur la température de la pompe.","Mécanique, électronique embarquée et maintenance réunies."],
+ chart:[["Sprint 1 : 24 SP restants",60,"#b3402a"],["Sprint 2 : 11 SP restants",27,"#1f4e79"],["Sprint 3 : 0 SP restant",2,"#2f8a5b"]],
+ tools:[["CATIA V5","Modèle 3D de la fontaine."],["ESP32","Pilotage de la pompe, des LED et des capteurs."],["Capteur à ultrasons, LED RGB","Mesure de la hauteur du jet et effets lumineux."],["Jumeau numérique","Suivi et simulation du fonctionnement."],["Scrum, burndown chart","4 epics, backlog priorisé, suivi des story points."]],
+ imgs:[["images/fontaine/fontaine.jpg","Fontaine lumineuse"],["images/fontaine/burndown.jpg","Burndown chart"]]}
+];
+var $=function(i){return document.getElementById(i)};
+function tg(a){return '<ul class="tags">'+a.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'}
+$("cards").innerHTML=D.map(function(p,i){return '<a class="card" href="#'+p.id+'"><img src="'+p.imgs[0][0]+'" alt="" loading="lazy" onerror="this.remove()"><div class="cb"><p class="pm">PRJ-0'+(i+1)+' · '+p.tag+'</p><h3>'+p.t+'</h3><p style="margin:0">'+p.sum+'</p><div class="kv"><b>'+p.kpi[0]+'</b><span>'+p.kpi[1]+'</span></div>'+tg(p.tools.slice(0,4).map(function(t){return t[0]}))+'<p style="margin:12px 0 0;font-weight:600;color:var(--steel)">Voir le projet →</p></div></a>'}).join('');
+function page(i){var p=D[i],n=D[(i+1)%D.length],q=D[(i+D.length-1)%D.length];
+return '<a class="back" href="#projets">← Tous les projets</a><div class="ph"><p class="pm">PRJ-0'+(i+1)+' · '+p.tag+'</p><h1>'+p.t+'</h1><div class="big">'+p.big.map(function(b){return '<div><b>'+b[0]+'</b><span>'+b[1]+'</span></div>'}).join('')+'</div></div>'+
+'<div class="pg"><h2>Contexte</h2><p style="max-width:760px">'+p.ctx+'</p></div>'+
+'<div class="pg"><h2>Démarche</h2><ol>'+p.steps.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ol></div>'+
+'<div class="pg"><h2>Résultats</h2><ul class="r">'+p.res.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ul>'+(p.chart?'<div style="max-width:520px;margin-top:18px">'+p.chart.map(function(c){return '<div class="bar" style="width:'+c[1]+'%;background:'+c[2]+'">'+c[0]+'</div>'}).join('')+'</div>':'')+(p.note?'<p class="note">'+p.note+'</p>':'')+(p.link?'<p><a href="'+p.link[0]+'">'+p.link[1]+'</a></p>':'')+'</div>'+
+'<div class="pg"><h2>Photos et visuels</h2><div class="gal">'+p.imgs.map(function(m){return '<figure><img src="'+m[0]+'" alt="'+m[1]+'" loading="lazy" onerror="this.closest(\'figure\').remove()"><figcaption>'+m[1]+'</figcaption></figure>'}).join('')+'</div></div>'+
+'<div class="pg"><h2>Outils et usage</h2><p class="sub" style="margin-bottom:14px">Avec quoi j\'ai travaillé, et pour faire quoi.</p><div class="tw"><table><thead><tr><th>Outil</th><th>Utilisation dans ce projet</th></tr></thead><tbody>'+p.tools.map(function(t){return '<tr><td>'+t[0]+'</td><td>'+t[1]+'</td></tr>'}).join('')+'</tbody></table></div></div>'+
+'<div class="nav2"><a href="#'+q.id+'">← '+q.t+'</a><a href="#'+n.id+'">'+n.t+' →</a></div>'}
+function route(){var h=location.hash.slice(1),i=D.findIndex(function(p){return p.id===h});
+if(i>=0){$("home").hidden=true;$("proj").hidden=false;$("pc").innerHTML=page(i);document.title=D[i].t+" — Ilyass EL GHZAOUI";window.scrollTo(0,0)}
+else{var was=$("home").hidden;$("proj").hidden=true;$("home").hidden=false;document.title="Ilyass EL GHZAOUI — Maintenance, Fiabilité, Qualité | Stage PFE février 2027";var e=h&&$(h);if(e)e.scrollIntoView();else if(was)window.scrollTo(0,0)}}
+addEventListener("hashchange",route);route();
+</script>
+</body></html>
